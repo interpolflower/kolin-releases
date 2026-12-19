@@ -1,0 +1,9 @@
+{
+    "version":  "0.3.1",
+    "date":  "2026-12-19",
+    "sha256":  "3E7A39BC097C848C5563720107A576CA5B936366397FD7C3903FE3B811835CBB",
+    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.3.1/KOLIN-v0.3.1-win64.exe",
+    "androidSha256":  "DC5A8DE57CC6E7D44086E4A5A80379D4ED15AFC3ECA1C6DE8F74DF5548DB4E7D",
+    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.3.1/KOLIN-v0.3.1-android-arm64.apk",
+    "notes":  "KOLIN v0.3.1 — новая фирменная иконка KL ///, встроенный вход VK ID с кодом подтверждения на Android, бесконечная Моя волна (18+ треков + автоподгрузка), мобильный UI с 48dp кнопками и шторками."
+}
