@@ -3,7 +3,7 @@
     "date":  "2026-12-23",
     "sha256":  "180196ED135C3EF9938D6BE215AB8756FA8300CE1D9F8A2D9B42D1B75203ED20",
     "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.5.0/KOLIN-v0.5.0-win64.exe",
-    "androidSha256":  "A1E883FDF40F5956C4244B02AD04F5914E4B8FEE06654AF19DEB86F76BF302E9",
+    "androidSha256":  "F954288BD30D8D622C0DD3F5BAF2A6BB68D0DB851129F3CC5451C4411E965F9C",
     "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.5.0/KOLIN-v0.5.0-android-arm64.apk",
     "notes":  "KOLIN v0.5.0: компактный мобильный UI без подбородка, офлайн-скачивание (ПК + Android), MP3 через @muzicKL_bot в веб-версии, обновлённый splash и приветствие, фикс переключения треков на iPhone"
 }
