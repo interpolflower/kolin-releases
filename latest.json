@@ -1,9 +1,9 @@
 {
-    "version":  "0.3.1",
-    "date":  "2026-12-19",
-    "sha256":  "3E7A39BC097C848C5563720107A576CA5B936366397FD7C3903FE3B811835CBB",
-    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.3.1/KOLIN-v0.3.1-win64.exe",
-    "androidSha256":  "DC5A8DE57CC6E7D44086E4A5A80379D4ED15AFC3ECA1C6DE8F74DF5548DB4E7D",
-    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.3.1/KOLIN-v0.3.1-android-arm64.apk",
-    "notes":  "KOLIN v0.3.1 — новая фирменная иконка KL ///, встроенный вход VK ID с кодом подтверждения на Android, бесконечная Моя волна (18+ треков + автоподгрузка), мобильный UI с 48dp кнопками и шторками."
+    "version":  "0.4.0",
+    "date":  "2026-12-23",
+    "sha256":  "1EA10758AC2373AF9BD4FBCFD5A2157597C68AE97C9462A4AEE53B85208ED819",
+    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.4.0/KOLIN-v0.4.0-win64.exe",
+    "androidSha256":  "B2833E7682B36F62C4D5985C22CABF52B7D5082566E4390CABDAEA2E5EF26BB9",
+    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.4.0/KOLIN-v0.4.0-android-arm64.apk",
+    "notes":  "KOLIN v0.4.0: смешанная волна VK+SC, автообновление (Windows + Android), фикс сети/VPN на Android, фикс VK Мои треки и SoundCloud 401"
 }
