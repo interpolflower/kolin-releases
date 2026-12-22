@@ -1,9 +1,9 @@
 {
-    "version":  "0.6.0",
+    "version":  "0.6.1",
     "date":  "2026-12-23",
-    "sha256":  "A39A4F0FD955E98EF5EA05ECA9E2B38D63102FCB3179F8DB623CD45C60F02A81",
-    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.0/KOLIN-v0.6.0-win64.exe",
-    "androidSha256":  "57A29FB173DD9E61CAE8435038E085C2990A83DC01085DCE504BE26359C6B310",
-    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.0/KOLIN-v0.6.0-android-arm64.apk",
-    "notes":  "KOLIN v0.6.0: кибербезопасность (анти-SSRF, HMAC /stream, DPAPI, строгий SHA-256, чистые бинарники без путей), фикс скачивания SoundCloud везде, новый Вайб-режим (автоцвет обложки, винил/кольцо, 5 сцен) и глубокая персонализация (6 тем, HEX-акцент, обои, шрифты, плотность и мастер при запуске)"
+    "sha256":  "FE39628EF04918FC8BE7E884842BA9004489141713424557585B51603F9C1F1F",
+    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.1/KOLIN-v0.6.1-win64.exe",
+    "androidSha256":  "BBF8130D0E6BDB1BC733A5650FC5C2146A310FD94A6C8EC16F893CA112F57092",
+    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.1/KOLIN-v0.6.1-android-arm64.apk",
+    "notes":  "KOLIN v0.6.1: исправлена ошибка аудиопотока VK (код 4 — добавлены российские CDN *.vkuseraudio.ru) и сдвинут тост в мобильном Вайб-режиме выше кнопки Play"
 }
