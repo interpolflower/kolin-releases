@@ -1,9 +1,9 @@
 {
-    "version":  "0.5.0",
+    "version":  "0.6.0",
     "date":  "2026-12-23",
-    "sha256":  "180196ED135C3EF9938D6BE215AB8756FA8300CE1D9F8A2D9B42D1B75203ED20",
-    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.5.0/KOLIN-v0.5.0-win64.exe",
-    "androidSha256":  "F954288BD30D8D622C0DD3F5BAF2A6BB68D0DB851129F3CC5451C4411E965F9C",
-    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.5.0/KOLIN-v0.5.0-android-arm64.apk",
-    "notes":  "KOLIN v0.5.0: компактный мобильный UI без подбородка, офлайн-скачивание (ПК + Android), MP3 через @muzicKL_bot в веб-версии, обновлённый splash и приветствие, фикс переключения треков на iPhone"
+    "sha256":  "3ACFA35BD9D52D77C3B2A902F0BB4EBD3D1220F0023C6758FD0DAF1D2DCB8160",
+    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.0/KOLIN-v0.6.0-win64.exe",
+    "androidSha256":  "88C92C870F763F9F90C1BD75F1A2573F58E35C351CD406352601CC8F24D0BC9F",
+    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.0/KOLIN-v0.6.0-android-arm64.apk",
+    "notes":  "KOLIN v0.6.0: кибербезопасность (анти-SSRF, HMAC /stream, DPAPI, строгий SHA-256, чистые бинарники без путей), фикс скачивания SoundCloud везде, новый Вайб-режим (автоцвет обложки, винил/кольцо, 5 сцен) и глубокая персонализация (6 тем, HEX-акцент, обои, шрифты, плотность и мастер при запуске)"
 }
