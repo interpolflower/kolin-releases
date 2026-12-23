@@ -1,9 +1,9 @@
 {
-    "version":  "0.6.2",
-    "date":  "2026-12-23",
-    "sha256":  "1D72F0C84844939492D308432AADC29E63C62981FFE214F6FB9DD19C77D6798C",
-    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.2/KOLIN-v0.6.2-win64.exe",
-    "notes":  "KOLIN v0.6.2 release (Windows + Android)",
-    "androidSha256":  "6FEEB06B2228E09D457F053E6810D859E48627E64469F397E8B8006CA45D9EFD",
-    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.2/KOLIN-v0.6.2-android-arm64.apk"
+    "version":  "0.6.3",
+    "date":  "2026-12-24",
+    "sha256":  "BDDC0F11CAA93F3757137CF86BFD60225400EEFB46C5857A505D78FDF9D23C54",
+    "url":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.3/KOLIN-v0.6.3-win64.exe",
+    "notes":  "KOLIN v0.6.3 release (Windows + Android)",
+    "androidSha256":  "81D34915517464F5CB62E7C763DFDAE3B5884528C28AA659094B9C7B54D88DA9",
+    "androidUrl":  "https://github.com/interpolflower/kolin-releases/releases/download/v0.6.3/KOLIN-v0.6.3-android-arm64.apk"
 }
